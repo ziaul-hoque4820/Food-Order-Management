@@ -1,10 +1,12 @@
 import React from 'react'
 
-function CustomerNameInput() {
+function CustomerNameInput({ customerInfo, handleNameChange }) {
     return (
         <div className="mb-4">
             <label className="block text-sm font-medium mb-2">Customer Name</label>
             <input
+                value={customerInfo.name}
+                onChange={handleNameChange}
                 type="text"
                 name="customerName"
                 required
