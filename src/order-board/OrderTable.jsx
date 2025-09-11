@@ -1,6 +1,6 @@
 import React from 'react'
 
-function OrderTable() {
+function OrderTable({ orders, handleDelete, handleDeliver }) {
     return (
         <div className="bg-cardbg rounded-lg p-4">
             <div className="reports-container">
@@ -16,25 +16,36 @@ function OrderTable() {
                         </tr>
                     </thead>
                     <tbody className="text-sm">
-                        <tr className="border-t border-gray-700">
-                            <td className="py-3">425742</td>
-                            <td className="py-3">Ziaul hoque</td>
-                            <td className="py-3">5</td>
-                            <td className="py-3">456</td>
-                            <td className="py-3">
-                                <span className='text-red-500'>Eending</span>
-                            </td>
-                            <td className="py-3">
-                                <button
-                                    className="bg-gray-800 hover:bg-red-600 text-xs px-3 py-1 rounded-full mr-1 transition-colors duration-300">
-                                    Delete
-                                </button>
-                                <button
-                                    className="bg-gray-800 hover:bg-green-600 text-xs px-3 py-1 rounded-full transition-colors duration-300">
-                                    DELIVER
-                                </button>
-                            </td>
-                        </tr>
+                        {
+                            orders.map(order => (
+                                <tr
+                                    key={order.id}
+                                    className="border-t border-gray-700">
+                                    <td className="py-3">{order.id}</td>
+                                    <td className="py-3">{order.customerName}</td>
+                                    <td className="py-3">{order.items.length}</td>
+                                    <td className="py-3">{order.totalAmount}</td>
+                                    <td className="py-3">
+                                        <span className={order.status === "PENDING" ? 'text-red-500' : 'text-green-500'}>{order.status}</span>
+                                    </td>
+                                    <td className="py-3">
+                                        <button
+                                            onClick={() => handleDelete(order.id)}
+                                            className="bg-gray-800 hover:bg-red-600 text-xs px-3 py-1 rounded-full mr-1 transition-colors duration-300">
+                                            Delete
+                                        </button>
+                                        {order.status === 'PENDING' && (
+                                            <button
+                                                onClick={() => handleDeliver(order.id)}
+                                                className="bg-gray-800 hover:bg-green-600 text-xs px-3 py-1 rounded-full transition-colors duration-300">
+                                                DELIVER
+                                            </button>
+                                        )}
+                                    </td>
+                                </tr>
+                                
+                            ))
+                        }
                     </tbody>
                 </table>
             </div>

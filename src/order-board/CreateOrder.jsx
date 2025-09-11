@@ -30,7 +30,8 @@ function CreateOrder({ onOrderSubmit }) {
         if (customerName.name && selectedItems.length > 0) {
             const orderData = {
                 customerName: customerName.name,
-                items: selectedItems
+                items: selectedItems,
+                totalAmount: claculateTotal()
             };
             onOrderSubmit(orderData);
             setCustomerName({ name: '' });
