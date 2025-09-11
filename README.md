@@ -14,7 +14,7 @@ _Add your project screenshot here_
 ## 🚀 Live Demo  
 Check out the live version of the project here:  
 
-👉 [View Live Demo](https://github.com/ziaul-hoque4820/Food-Order-Management)  
+👉 [View Live Demo](https://food-order-management-ziaul.vercel.app/)  
 
 ---
 
@@ -70,15 +70,15 @@ Follow these steps to run the project locally:
    git clone https://github.com/ziaul-hoque4820/Food-Order-Management.git
   ```
 2. **Navigate to the project directory:**  
-   ```bash
+   ```
    cd Food-Order-Management
    ```
 3. **Install NPM packages:**  
-   ```bash
+   ```
    npm install
    ```
 4. **Run the development server:**  
-   ```bash
+   ```
    npm run dev
    ```
 👉 The app will be available at http://localhost:5173 (or another port if 5173 is busy).
