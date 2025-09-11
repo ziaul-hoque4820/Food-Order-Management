@@ -68,7 +68,7 @@ Follow these steps to run the project locally:
 1. **Clone the repository:**  
    ```bash
    git clone https://github.com/ziaul-hoque4820/Food-Order-Management.git
-  ```
+   ```
 2. **Navigate to the project directory:**  
    ```bash
    cd Food-Order-Management
