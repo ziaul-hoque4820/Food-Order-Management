@@ -67,7 +67,7 @@ Follow these steps to run the project locally:
 
 1. **Clone the repository:**  
    ```bash
-   git clone https://github.com/ziaul-hoque4820/Food-Order-Management.git
+   git clone https://github.com/ziaulhoquepatwary/Food-Order-Management.git
    ```
 2. **Navigate to the project directory:**  
    ```bash
@@ -89,7 +89,7 @@ Follow these steps to run the project locally:
 
 **Ziaul Hoque Patwary**  
 📧 Email: [**ziaul.dev@gmail.com**] 
-🔗 GitHub: [ziaul-hoque4820](https://github.com/ziaul-hoque4820)
+🔗 GitHub: [ziaulhoquepatwary](https://github.com/ziaulhoquepatwary)
 
 ---
 
